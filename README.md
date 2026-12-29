@@ -30,3 +30,6 @@ Ranking latency: 0.74 ms per query
 - Relevance is a proxy (shared genres), not user judgement. Genres are removed from the features during
   evaluation; the app includes them, so these scores do not measure the app's exact feature set.
 - Collaborative and hybrid filtering are not benchmarked: this dataset has no per-user ratings.
+
+## Research Paper
+[Read the paper](docs/paper.pdf)
